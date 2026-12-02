@@ -1,4 +1,4 @@
-<p align="center">
+… ..<p align="center">
   <img src="assets/img/quickmonero-qm.png" width="180" alt="QuickMonero">
 </p>
 
@@ -162,3 +162,4 @@ projects. Their original copyright notices and license terms are retained in the
 repository and distributed application.
 
 QuickMonero is independently maintained by the AltForger community.
+؟؟؟؟……… 
